@@ -4,7 +4,7 @@ Imagine ten minutes before the bride walks in, the zip on her dress breaks.
 
 Everyone is shouting for the tailor. I'm the one asking:
 
-> #### "Who has safety pins?" 
+** "Who has safety pins?" 
 
 The pins get her down the aisle. Before the first dance, the zip is changed.
 
