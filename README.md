@@ -14,6 +14,4 @@ You have better things to do today. I build productivity tools that help you get
 
 ---
 
-🎧 **Something I made:** [natural voices that run on a cheap phone, with no internet](https://productcitydev.github.io/voices/)
-
 📬 **What just broke on you?** [Tell me about it](mailto:israeljuri0@gmail.com)
